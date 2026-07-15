@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="efec652183ebb21077469cb6feaad3dd" extends="sn_creatorstudio_task" label="Tutoriel PCH Request" max_length="40" name="x_982322_tutorie_0_request" type="collection"/>
+</database>

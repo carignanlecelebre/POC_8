@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Tutoriel PCH Audience">acfc292183ebb21077469cb6feaad37d</applicability>
+        <list display_value="Closed">78fc292183ebb21077469cb6feaad39b</list>
+        <order>0</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-10 16:27:48</sys_created_on>
+        <sys_id>f0fc292183ebb21077469cb6feaad3ab</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Tutoriel PCH" source="x_982322_tutorie_0">9fec652183ebb21077469cb6feaad3cb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Tutoriel PCH">9fec652183ebb21077469cb6feaad3cb</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_f0fc292183ebb21077469cb6feaad3ab</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-10 16:27:48</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+</record_update>
